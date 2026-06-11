@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixealo | Servicios de Construcción</title>
+    <meta name="description" content="Encuentra profesionales para servicios de construcción, reparaciones y más en Fixealo.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="header-title">Fixealo</a>
+            <p class="header-subtitle">"Cuando construimos, pensemos que construimos para siempre." – John Ruskin</p>
+        </div>
+        <div class="header-right">
+            <button class="btn">Sign Up</button>
+            <button class="btn">Login</button>
+            <a href="login.html" class="btn">Login</a>
+        </div>
+    </header>
+    <div class="app-container">
+        <!-- Sidebar Trigger Area -->
+        <div class="sidebar-trigger"></div>
+        
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar" id="sidebar">
+            <div class="sidebar-header">Categorías</div>
+            <ul class="category-list" id="category-list">
+                <!-- Categories injected here by JS -->
+            </ul>
+        </aside>
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <div class="actions-bar">
+                <a href="crear-anuncio.html" class="btn btn-primary btn-create">Crear Anuncio</a>
+            </div>
+            <!-- Top Image Menu -->
+            <div class="image-menu" id="image-menu">
+                <!-- Example static images using Unsplash API related to construction -->
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1541888086425-d81bb19240f5?w=500&h=400&fit=crop" alt="Construcción">
+                    <div class="overlay">Construcción General</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=500&h=400&fit=crop" alt="Arquitectura">
+                    <div class="overlay">Arquitectura</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=500&h=400&fit=crop" alt="Carpintería">
+                    <div class="overlay">Trabajo en Madera</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=500&h=400&fit=crop" alt="Electricidad">
+                    <div class="overlay">Electricidad</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500&h=400&fit=crop" alt="Plomería">
+                    <div class="overlay">Plomería</div>
+                </div>
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=500&h=400&fit=crop" alt="Interiores">
+                    <div class="overlay">Interiores Lujo</div>
+                </div>
+            </div>
+            <!-- Ads List -->
+            <h2 class="ads-header" id="ads-section-title">Anuncios Recientes</h2>
+            <div class="ads-list" id="ads-list">
+                <!-- Ads injected here by JS -->
+            </div>
+            <!-- Pagination -->
+            <div class="pagination" id="pagination">
+                <!-- Pagination buttons injected here by JS -->
+            </div>
+        </main>
+    </div>
+    <!-- Scripts -->
+    <script src="categories.js"></script>
+    <script src="store.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

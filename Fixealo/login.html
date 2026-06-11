@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Fixealo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="header-title">Fixealo</a>
+        </div>
+        <div class="header-right">
+            <a href="login.html" class="btn">Login</a>
+        </div>
+    </header>
+    <div class="app-container" style="justify-content: center; align-items: center; padding: 2rem;">
+        
+        <div class="form-container auth-container">
+            <h1 class="form-title">Iniciar sesión</h1>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <label class="form-label" for="username">Username</label>
+                    <input type="text" id="username" class="form-control" required placeholder="Tu nombre de usuario">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <input type="password" id="password" class="form-control" required placeholder="Tu contraseña">
+                    <div class="validation-error" id="password-error">La contraseña debe tener mínimo 8 caracteres, 1 número y no contener / " \ - _ [ ] { } !</div>
+                </div>
+                <div class="form-submit" style="margin-top: 2rem;">
+                    <button type="submit" id="btn-login" class="btn btn-primary btn-submit" disabled>Ingresar</button>
+                </div>
+                <div class="auth-link-container">
+                    <a href="register.html" class="auth-link">¿No posees cuanta? REGISTRATE AQUI</a>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>

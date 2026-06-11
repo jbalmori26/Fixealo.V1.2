@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Anuncio | Fixealo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-left">
+            <a href="index.html" class="header-title">Fixealo</a>
+            <p class="header-subtitle">"Cuando construimos, pensemos que construimos para siempre." – John Ruskin</p>
+        </div>
+        <div class="header-right">
+            <button class="btn">Sign Up</button>
+            <button class="btn">Login</button>
+            <a href="login.html" class="btn">Login</a>
+        </div>
+    </header>
+    <div class="app-container" style="justify-content: center; padding: var(--spacing-generous) 2rem;">
+        
+        <div class="form-container">
+            <h1 class="form-title">Crear Nuevo Anuncio</h1>
+            
+            <form id="create-ad-form">
+                <div class="form-group">
+                    <label class="form-label" for="titulo">Título</label>
+                    <input type="text" id="titulo" class="form-control" required placeholder="Ej. Maestro de Obra con 10 años de experiencia">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="compania">Nombre de Compañía (o Personal)</label>
+                    <input type="text" id="compania" class="form-control" required placeholder="Ej. Construcciones López">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="descripcion">Descripción</label>
+                    <textarea id="descripcion" class="form-control" required placeholder="Describe los servicios que ofreces..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="precio">Precios Aproximados</label>
+                    <input type="text" id="precio" class="form-control" required placeholder="Ej. Desde $50 / hora o Presupuesto gratis">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="contacto">Número de Contacto</label>
+                    <input type="text" id="contacto" class="form-control" required placeholder="Ej. +1 234 567 890">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="foto">Foto a Subir</label>
+                    <input type="file" id="foto" class="form-control" accept="image/*" required>
+                    <small>Se recomienda subir una imagen horizontal de buena calidad.</small>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Categorías (Elige hasta 5)</label>
+                    <div class="checkbox-grid" id="categories-grid">
+                        <!-- Checkboxes injected by JS -->
+                    </div>
+                    <div class="category-error" id="category-error">Debes seleccionar entre 1 y 5 categorías.</div>
+                </div>
+                <div class="form-submit">
+                    <button type="submit" class="btn btn-primary btn-submit">Publicar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- Scripts -->
+    <script src="categories.js"></script>
+    <script src="store.js"></script>
+    <script src="create-advertisement.js"></script>
+</body>
+</html>
